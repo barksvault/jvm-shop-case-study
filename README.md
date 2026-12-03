@@ -1,4 +1,4 @@
-# JVM Shop Lines — Case Study
+# JVM Shop Lines: Case Study
 
 **E-Commerce-Erlebnis für ein Berliner Singlet-Label.**
 
@@ -10,7 +10,7 @@ Dieses Repo ist eine **Case Study ohne Quellcode**: Das Projekt läuft für eine
 
 ## Aufgabe
 
-Statt eines austauschbaren Shopify-Standardthemes eine Shop-Seite, die sich wie eine eigene Produktwelt anfühlt: ein JS-gesteuertes One-Page-Erlebnis mit Coverflow-Carousel, Archiv-Ansicht und Warenkorb-Drawer — ohne Framework-Overhead.
+Statt eines austauschbaren Shopify-Standardthemes eine Shop-Seite, die sich wie eine eigene Produktwelt anfühlt: ein JS-gesteuertes One-Page-Erlebnis mit Coverflow-Carousel, Archiv-Ansicht und Warenkorb-Drawer, ohne Framework-Overhead.
 
 ## Umsetzung
 
