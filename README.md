@@ -1,12 +1,14 @@
-# JVM Shop Lines: Case Study
+# JVM Berlin: Case Study
 
-**E-Commerce-Erlebnis für ein Berliner Singlet-Label.**
+**Onlineshop für ein unabhängiges Berliner Clubwear-Label.**
 
-![JVM Shop](docs/screenshot.png)
+**Live:** [jvm-berlin.com](https://jvm-berlin.com)
+
+![JVM Shop](docs/screenshot.jpg)
 
 ---
 
-Dieses Repo ist eine **Case Study ohne Quellcode**: Das Projekt läuft für einen laufenden Kunden auf Shopify, der Code bleibt privat. Hier zeige ich Aufgabe, Umsetzung und Ergebnis.
+Dieses Repo ist eine **Case Study ohne Quellcode**: Das Projekt läuft für einen Kunden auf Shopify, der Code bleibt privat. Hier zeige ich Aufgabe, Umsetzung und Ergebnis.
 
 ## Aufgabe
 
